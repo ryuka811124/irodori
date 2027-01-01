@@ -1,0 +1,11 @@
+[package]
+name = "irodori-fleet"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+irodori-agent.workspace = true
+anyhow.workspace = true
+tokio.workspace = true
+tracing-subscriber.workspace = true

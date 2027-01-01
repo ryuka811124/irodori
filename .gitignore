@@ -1,0 +1,9 @@
+target/
+node_modules/
+web/dist/
+web/dist-screen/
+web/test-results/
+web/playwright-report/
+desktop/*/gen/
+var/
+.env

@@ -1,0 +1,23 @@
+{
+  "name": "irodori-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && vite build --mode screen",
+    "check": "svelte-check --tsconfig ./tsconfig.json --fail-on-warnings",
+    "test": "vitest run",
+    "e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@sveltejs/vite-plugin-svelte": "7.4.0",
+    "@types/node": "^24",
+    "svelte": "5.64.0",
+    "svelte-check": "4.8.2",
+    "typescript": "^6",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}

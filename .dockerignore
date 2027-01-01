@@ -1,0 +1,9 @@
+**/target
+**/node_modules
+var
+.env
+.git
+docs
+desktop
+web/dist
+web/dist-screen

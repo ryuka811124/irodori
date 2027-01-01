@@ -1,0 +1,8 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Irodori Player",
+  "identifier": "jp.irodori.player",
+  "build": { "frontendDist": "../../web/dist-screen" },
+  "app": { "windows": [], "security": { "csp": "default-src 'none'" } },
+  "bundle": { "active": false, "icon": ["icons/icon.png"] }
+}

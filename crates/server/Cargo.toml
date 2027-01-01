@@ -1,0 +1,32 @@
+[package]
+name = "irodori-server"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+irodori-core.workspace = true
+anyhow.workspace = true
+argon2 = "0.5"
+axum.workspace = true
+bytes = "1"
+chrono.workspace = true
+futures-util.workspace = true
+object_store = { version = "0.14", default-features = false, features = ["aws"] }
+rand.workspace = true
+rusqlite = { version = "0.44", features = ["bundled"] }
+rust-embed = { version = "8", features = ["debug-embed", "mime-guess"] }
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+tempfile = "3"
+tokio.workspace = true
+tokio-util = { version = "0.7", features = ["io"] }
+tower-http = { version = "0.6", features = ["cors"] }
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[dev-dependencies]
+irodori-agent.workspace = true
+irodori-fleet.workspace = true
+reqwest = { version = "0.13", default-features = false, features = ["rustls", "json", "stream", "multipart"] }

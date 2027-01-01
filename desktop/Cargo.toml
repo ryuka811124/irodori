@@ -1,0 +1,15 @@
+# The two desktop programs. A workspace of their own, because only they need the WebKit development files.
+[workspace]
+resolver = "3"
+members = ["studio", "player"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.release]
+strip = true
